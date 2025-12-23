@@ -1,0 +1,5 @@
+Software_Development C++ DSA OOPS
+Core_CPP C++ OOPS
+Web_Development HTML CSS JavaScript
+Data_Analyst Python SQL
+Machine_Learning Python ML Statistics
